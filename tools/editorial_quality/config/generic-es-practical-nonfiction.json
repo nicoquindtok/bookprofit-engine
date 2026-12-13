@@ -1,0 +1,49 @@
+{
+  "profile_id": "generic-es-practical-nonfiction-v1",
+  "language": "es",
+  "genre": "no ficción práctica",
+  "audience": "personas adultas",
+  "classification": {
+    "priority": ["contents", "glossary", "index", "exercise", "program", "references"],
+    "heading_patterns": {
+      "contents": ["(^| / )(Contenido|Índice)$"],
+      "references": ["(^| / )(Referencias|Fuentes|Recursos)($| / )"],
+      "glossary": ["(^| / )Glosario$"],
+      "index": [],
+      "exercise": ["Ejercicio", "Práctica"],
+      "program": []
+    }
+  },
+  "analysis": {
+    "unit_heading_patterns": [],
+    "primary_content_types": ["narrative", "exercise", "program"],
+    "term_content_types": ["narrative", "exercise", "program"],
+    "allowed_repeated_phrases": [],
+    "ngram_stopwords": ["a", "al", "con", "de", "del", "el", "en", "es", "la", "las", "lo", "los", "no", "o", "para", "por", "que", "se", "si", "su", "un", "una", "y"],
+    "limitations": [
+      "Perfil de partida; adaptar idioma, género, estructura, público, extensión, categorías, términos y umbrales antes de validar cada edición.",
+      "Los umbrales son señales configurables, no estándares universales.",
+      "Las métricas no determinan significado, originalidad, seguridad, conexión emocional ni autoría.",
+      "La legibilidad usa separación silábica heurística."
+    ]
+  },
+  "thresholds": {
+    "minimum_primary_words": 200,
+    "exact_paragraph_min_chars": 60,
+    "paragraph_start_words": 3,
+    "paragraph_start_min_count": 4,
+    "paragraph_start_report_limit": 20,
+    "ngram_sizes": [4, 5],
+    "ngram_min_count": 4,
+    "ngram_min_content_words": 2,
+    "ngram_report_limit": 40,
+    "similarity_min_words": 18,
+    "paragraph_jaccard": 0.62,
+    "similarity_report_limit": 20
+  },
+  "tracked_terms": [],
+  "constructions": [],
+  "terminology_sets": [],
+  "required_structure": [],
+  "forbidden_markers": ["\\[VERIFICAR\\]", "\\[FUENTE\\]", "\\[EDITOR\\]", "\\[DISEÑO\\]", "\\bTODO\\b", "\\bPENDIENTE\\b"]
+}
