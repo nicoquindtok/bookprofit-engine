@@ -1,5 +1,13 @@
 # Flujo editorial obligatorio
 
+## Capacidades y acceso a herramientas externas
+
+Al iniciar una producción, comprobar una vez las capacidades autorizadas del agente: lectura y escritura local, comandos, ejecución de aplicaciones, navegador, interfaz gráfica, conectores, permisos y herramientas requeridas por los formatos elegidos. Distinguir lo instalado en la computadora de lo accesible al agente. Usar el mecanismo nativo de permisos de Codex, Antigravity o Claude Code; no eludir restricciones.
+
+Cuando haga falta una aplicación, consultar primero rutas, configuración y registros de ejecución previos; comprobar si ya está abierta y, en Windows, la ruta del ejecutable del proceso cuando los permisos lo permitan. Verificar una vez si puede ejecutarse en el entorno autorizado. Si falla el acceso a una instalación existente, solicitar el permiso específico o la ruta al usuario y realizar como máximo una comprobación adicional. No confundir un fallo de permisos con una aplicación ausente.
+
+Kindle Previewer solo se requiere para ediciones Kindle. Si no está instalado, informar que Amazon lo ofrece gratuitamente y pedir autorización para descargarlo e instalarlo desde la [página oficial de Kindle Previewer](https://kdp.amazon.com/en_US/help/topic/G202131170), verificada el 14 de diciembre de 2026. Si no puede instalarse automáticamente, ofrecer el enlace oficial para instalación manual. Si no hay acceso gráfico compatible, ofrecer al usuario la inspección visual manual y registrar qué parte realizó realmente. La validación pendiente afecta solo a los EPUB; las etapas independientes continúan. No reinstalar ni buscar repetidamente. La validación funcional se rige por `FINAL_DELIVERY_STANDARD.md`.
+
 ## Estados
 
 Cada fase utiliza uno de estos estados: `no iniciada`, `en curso`, `en revisión`, `aprobada`, `bloqueada`. Solo puede comenzar una fase dependiente cuando sus entradas estén aprobadas. Las excepciones deben quedar registradas.
@@ -18,10 +26,10 @@ En proyectos con autorización general registrada, el resultado puede ser `auto-
 | 6 | Escritura del manuscrito | Borrador completo original en el maestro en-US o idioma maestro aprobado; señales incrementales registradas | **Aprobación humana para cerrar redacción** |
 | 7 | Verificación de afirmaciones y fuentes | Registro de afirmaciones con veredicto y citas | Cero afirmaciones críticas sin verificar |
 | 8 | Edición, corrección y localización | Maestro editado mediante evaluación independiente, corrección localizada y postvalidación; después, traducción/localización y corrección independiente | **Gate cuantitativo/semántico superado y aprobación humana del maestro y de cada edición lingüística** |
-| 9 | Diseño de portada | Dirección artística (`commercial-cover-design` + `cover-references/`), 2–3 conceptos distintos y selección, producción editable (`editorial-cover-production` / Photopea), pruebas a 100/150/250 px y tamaño original, contraportada/lomo según paginación real y auditoría independiente (`editorial-cover-review`) | **Autoridad vigente aplicada; gates artístico-comercial (cero causas de rechazo automático) y técnico KDP superados por separado; editabilidad Photopea comprobada sobre límites reales renderizados** |
+| 9 | Diseño de portada | Dirección artística, 2–3 conceptos distintos, producción de JPG Kindle y PDF de cubierta según formato, pruebas reales a 100/150/250 px y auditoría independiente | Gates artístico-comercial V3 y técnico KDP superados por separado sobre los archivos finales |
 | 10 | Diseño y maquetación interior | Plan visual funcional, registro común de recursos, sistema visual y maquetas por formato/idioma; numeración exterior reflejada con primera página sin número | **Autoridad vigente y control de calidad por formato/idioma** |
-| 11 | Exportación EPUB, DOCX y PDF | Archivos versionados por idioma derivados del manuscrito correspondiente; cubierta impresa creada después del interior final | Exportación reproducible; sin depender de Canva; paquete conforme a `FINAL_DELIVERY_STANDARD.md` |
-| 12 | Validación técnica y visual | Informe independiente por edición, geometría automatizada del 100 % del PDF final, pruebas locales de archivos y PSD/Photopea y comparación bilingüe | **Aprobación de calidad; cero infracciones geométricas y cero bloqueos locales abiertos. KDP Print Previewer y prueba física se realizan al publicar** |
+| 11 | Exportación EPUB y PDF | Archivos por idioma derivados del maestro Markdown; guía DOCX bilingüe única; cubierta impresa posterior al interior final | Exportación reproducible y paquete conforme a FINAL_DELIVERY_STANDARD.md |
+| 12 | Validación técnica y visual | Geometría automatizada del 100 % del PDF interior, EPUB y archivos gráficos finales, guía y comparación bilingüe | Cero infracciones geométricas y cero bloqueos locales abiertos; KDP Print Previewer y prueba física se realizan al publicar |
 | 13 | Preparación comercial para KDP | Recomendaciones de metadatos, descripción, categorías, keywords y checklist por edición/mercado | **Paquete de recomendaciones completo; decisiones finales y publicación reservadas al propietario** |
 | 14 | Marketing editorial | Desde el proyecto 003: paquete A+ completo e independiente por idioma; recursos gráficos complementarios proporcionados al libro; vídeo opcional | **A+ supera QA comercial/técnico y se incluye en la entrega. Publicación, publicidad y difusión permanecen reservadas al propietario** |
 
@@ -39,12 +47,12 @@ Amazon, YouTube, redes sociales y otras fuentes públicas pueden aportar señale
 4. El perfil del lector, enfoque narrativo y registro de promesas amplían los planes existentes conforme a `READER_CONNECTION_METHOD.md`; no constituyen un sistema paralelo.
 5. Edición y corrección trabajan sobre versiones identificadas del maestro.
 6. La edición es se deriva de una versión aprobada y congelada del maestro en-US; registra traducción y cambios conforme a `TRANSLATION_AND_LOCALIZATION.md`.
-7. EPUB, DOCX y PDF son derivados por idioma; nunca sustituyen sus manuscritos.
-8. Canva consume briefs y recursos aprobados, pero no conserva la única copia de texto o metadatos.
+7. EPUB y PDF son derivados por idioma del maestro Markdown; la única guía DOCX reúne la información de publicación bilingüe.
+8. La herramienta gráfica elegida consume briefs y recursos aprobados, pero no conserva la única copia de texto o metadatos.
 9. Cada visual parte de texto aprobado, función explícita y registro común; se selecciona el tipo más simple que preserve significado y se prepara primero una muestra representativa.
 10. La muestra pasa inspección visual y control de fidelidad, accesibilidad, formato e idioma antes de escalar. Las correcciones son localizadas y, tras tres intentos fallidos sobre el mismo defecto, se detiene la automatización y se solicita revisión humana.
 11. El informe de calidad enlaza exactamente las versiones validadas, reconcilia promesas y documenta la muestra estimada.
-12. El PDF interior aprobado fija el recuento real con el que se obtiene la plantilla oficial KDP y se construye la cubierta completa de esa edición.
+12. El PDF interior aprobado fija el recuento real con el que se calculan las dimensiones y el lomo conforme a KDP; la plantilla oficial solo se consulta temporalmente si hace falta.
 13. El PDF final de impresión se valida geométricamente en todas sus páginas y se reconcilia por hash con la entrega; la vista previa local del EPUB se limita a apertura, conversión y visualización nativa. KDP Print Previewer y la prueba física se documentan como acciones de publicación del propietario.
 14. Solo el paquete contractual validado y aprobado se traslada a la raíz de entrega elegida por el usuario.
 
@@ -60,7 +68,7 @@ Para el libro 001, el maestro en-US `1.0.0-rc3` fue aceptado mediante APR-011 y 
 
 ## Regla de cambios
 
-Un cambio posterior a una aprobación que afecte promesa, título, estructura, afirmaciones, portada, paginación o metadatos reabre el control correspondiente. Si cambia el recuento de páginas o cualquier parámetro de impresión, quedan invalidadas la plantilla KDP, el lomo, la cubierta completa, su PSD y sus pruebas. No se considera aprobado por arrastre.
+Un cambio posterior a una aprobación que afecte promesa, título, estructura, afirmaciones, portada, paginación o metadatos reabre el control correspondiente. Si cambia el recuento de páginas o cualquier parámetro de impresión, quedan invalidados el lomo, la cubierta completa y sus pruebas; se recalculan las dimensiones. No se considera aprobado por arrastre.
 
 ## Ciclo de calidad del manuscrito
 
@@ -74,7 +82,7 @@ En cada ciclo se revisan también nuevas promesas, preguntas abiertas, ejemplos,
 
 `texto aprobado → función y registro → selección del medio → dirección de arte → muestra representativa → inspección real → corrección localizada → variantes por idioma/formato → QA integral → decisión conforme a la autoridad vigente`.
 
-La producción no comienza por una cuota de imágenes. Se prueba primero el recurso de mayor riesgo o mayor capacidad de representar el método. Canva no decide afirmaciones, jerarquía metodológica ni texto; ejecuta un brief versionado. Un cambio de contenido reabre los visuales dependientes y un cambio de dimensiones, paginación o impresión reabre sus pruebas técnicas. La validación no genera capturas por página ni usa Paint o portapapeles; se apoya en comprobaciones deterministas, apertura nativa y muestras puntuales justificadas. El A+ aplica `READER_CONNECTION_METHOD.md` y copywriting sin fingir control psicológico, testimonios, urgencia, resultados ni promesas no demostradas.
+La producción no comienza por una cuota de imágenes. Se prueba primero el recurso de mayor riesgo o mayor capacidad de representar el método. Ninguna herramienta gráfica decide afirmaciones, jerarquía metodológica ni texto; ejecuta un brief versionado. Un cambio de contenido reabre los visuales dependientes y un cambio de dimensiones, paginación o impresión reabre sus pruebas técnicas. La validación no genera capturas por página ni usa Paint o portapapeles; se apoya en comprobaciones deterministas, apertura nativa y muestras puntuales justificadas. El A+ aplica `READER_CONNECTION_METHOD.md` y copywriting sin fingir control psicológico, testimonios, urgencia, resultados ni promesas no demostradas.
 
 
 ## Entregable Amazon Ads desde el libro 004

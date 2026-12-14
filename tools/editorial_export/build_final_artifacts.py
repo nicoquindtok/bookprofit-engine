@@ -2,7 +2,7 @@
 """Build production candidates for Book 001 from the approved Markdown masters.
 
 The script is deterministic and uses only bundled libraries.  It creates local
-high-resolution equivalents of the approved Canva visual system, a styled DOCX,
+high-resolution equivalents of the approved Canva visual system,
 a reflowable EPUB 3 and a mirrored-margin 6 x 9 inch print PDF.
 """
 
@@ -546,8 +546,6 @@ def main():
     if a.only_epub and a.only_pdf:
         ap.error("--only-epub and --only-pdf are mutually exclusive")
     items=parse(a.input); assets=a.assets_dir or a.outdir/"assets"; visuals=visual_map(a.lang,assets,generate=a.assets_dir is None)
-    if not a.only_epub and not a.only_pdf:
-        build_docx(items,a.outdir/(a.slug+".docx"),a.lang,visuals,author)
     if not a.only_epub:
         build_pdf(items,a.outdir/(a.slug+"-6x9-print.pdf"),a.lang,visuals,author)
     if not a.only_pdf:

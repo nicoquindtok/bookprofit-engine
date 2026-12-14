@@ -18,7 +18,7 @@
 
 - **Writing craft:** professional writing techniques, literary styles and devices, narrative structure, and endings that resolve and connect the book's ideas.
 - **Commercial research:** evidence-led opportunities, audience and genre analysis, positioning, and metadata for each market.
-- **Art direction:** cover concepts, visual hierarchy, editable source files, and separate artistic and technical quality gates.
+- **Art direction:** cover concepts, visual hierarchy, final JPG/PDF artwork, and separate artistic and technical quality gates.
 - **Bilingual production:** independent English and Spanish editions, with localization and consistency checks.
 - **Production and launch materials:** layout and export for eBook and print, A+ content, Amazon Ads research, and a publication guide.
 - **Editorial quality control:** source records, approvals, file checks, and review of the exact deliverables before release.
@@ -52,7 +52,9 @@ The repository folder is the working location. Final books go to the destination
 
 ## Tools and integrations
 
-You bring your own accounts, models, plugins, and connectors. Depending on your agent and environment, optional tools may include web research, image generation, Canva, Photopea, and layout or export software. The agent verifies availability before relying on a tool and explains what is limited when it is absent. No personal connection from the original creator is required.
+You bring your own accounts, models, plugins, and connectors. Depending on your agent and environment, optional tools may include web research, image generation, Canva, or layout and export software; Photopea is not required. The agent verifies availability before relying on a tool and explains what is limited when it is absent. No personal connection from the original creator is required.
+
+For the included Python export and validation scripts, use Python 3 with the packages actually imported by the selected script (commonly python-docx, Pillow, pypdf, and reportlab). Ask for authorization through your agent's native permission mechanism before installing anything. Microsoft Word and Photopea are optional. Covers can be made with authorized Canva, Photopea in a browser, Photoshop, an available image generator, or local graphics tools; the final JPG/PDF files must pass the same V3 checks. Kindle editions require the free [Kindle Previewer from Amazon](https://kdp.amazon.com/en_US/help/topic/G202131170) for conversion and a short visual check of each final EPUB. The agent checks existing installations and permissions first; if unavailable, it keeps only the EPUB validation pending while continuing other work.
 
 ## Video tutorial
 

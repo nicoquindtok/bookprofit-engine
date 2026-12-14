@@ -18,7 +18,7 @@
 
 - **Oficio de escritura:** técnicas profesionales, estilos y recursos literarios, estructuras narrativas y cierres que resuelven y conectan las ideas del libro.
 - **Investigación comercial:** oportunidades basadas en evidencia, análisis de lectores y géneros, posicionamiento y metadatos por mercado.
-- **Dirección artística:** conceptos de cubierta, jerarquía visual, fuentes editables y controles artísticos y técnicos independientes.
+- **Dirección artística:** conceptos de cubierta, jerarquía visual, archivos finales JPG/PDF y controles artísticos y técnicos independientes.
 - **Producción bilingüe:** ediciones independientes en inglés y español, con localización y controles de coherencia.
 - **Producción y materiales comerciales:** maquetación y exportación para eBook e impresión, contenido A+, investigación para Amazon Ads y guía de publicación.
 - **Control de calidad editorial:** registro de fuentes, aprobaciones, verificaciones de archivos y revisión de los entregables exactos antes de liberarlos.
@@ -52,7 +52,9 @@ La carpeta del repositorio es el espacio de trabajo; los libros terminados van a
 
 ## Herramientas e integraciones
 
-Cada usuario emplea sus propias cuentas, modelos, plugins y conectores. Según el agente y el entorno, pueden ser útiles la investigación web, la generación de imágenes, Canva, Photopea y programas de maquetación o exportación. El agente verifica la disponibilidad antes de depender de una herramienta y explica las limitaciones cuando falta. No se necesitan las conexiones personales del creador original.
+Cada usuario emplea sus propias cuentas, modelos, plugins y conectores. Según el agente y el entorno, pueden ser útiles la investigación web, la generación de imágenes, Canva y programas de maquetación o exportación; Photopea no es obligatorio. El agente verifica la disponibilidad antes de depender de una herramienta y explica las limitaciones cuando falta. No se necesitan las conexiones personales del creador original.
+
+Los scripts Python de exportación y validación necesitan Python 3 y las bibliotecas que importe cada script seleccionado (habitualmente python-docx, Pillow, pypdf y reportlab). Solicita autorización mediante el mecanismo nativo del agente antes de instalar nada. Microsoft Word y Photopea son opcionales. Las cubiertas pueden producirse con Canva autorizado, Photopea en navegador, Photoshop, un generador de imágenes disponible o herramientas gráficas locales; los JPG/PDF finales deben superar los mismos controles V3. Las ediciones Kindle requieren el [Kindle Previewer gratuito de Amazon](https://kdp.amazon.com/en_US/help/topic/G202131170) para convertir y revisar brevemente cada EPUB definitivo. El agente comprueba primero instalaciones y permisos; si no está disponible, deja pendiente solo esa validación y continúa las demás tareas.
 
 ## Tutorial en vídeo
 

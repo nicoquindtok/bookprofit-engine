@@ -37,7 +37,7 @@ La conexión MCP oficial fue verificada de nuevo el 29 de noviembre de 2026 medi
 7. Revisar visualmente contraste, legibilidad, ortografía, zonas seguras, sangrado y coherencia de metadatos.
 8. Exportar por un mecanismo comprobado y validar el archivo fuera de Canva.
 9. Revisar por idioma desbordamientos, cortes, saltos, ortografía, legibilidad en miniatura y correspondencia con metadatos.
-10. Crear o convertir la fuente editable conforme a `FINAL_DELIVERY_STANDARD.md`; comprobar en Photopea que sus capas y textos son realmente editables.
+10. Exportar y comprobar PORTADA.jpg y CUBIERTA_COMPLETA.pdf cuando correspondan, conforme a FINAL_DELIVERY_STANDARD.md.
 11. Registrar resultado, reintentos, tiempo observable, operaciones Canva y cualquier consumo reportado; no estimar créditos que el conector no exponga.
 
 ## Contenido A+ desde el proyecto 003
@@ -54,13 +54,13 @@ Fuentes oficiales consultadas el 29 de noviembre de 2026: [Ejemplos del Contenid
 
 ## Restricciones técnicas actuales
 
-- No se presupone exportación MCP a EPUB, DOCX o PDF: esas herramientas no forman parte del inventario observado de 37 operaciones.
-- No se presupone exportación MCP a PSD por capas: no aparece en el inventario observado ni se ha comprobado una ruta que conserve capas y texto nativo.
+- No se presupone exportación MCP a EPUB o PDF: se emplea la herramienta de producción realmente disponible y autorizada.
+- No se requiere exportación PSD ni comprobación de capas editables para aceptar los archivos gráficos finales.
 - EPUB se producirá desde el manuscrito maestro mediante un proceso externo futuro y se validará con Kindle Previewer.
-- DOCX se producirá desde el manuscrito maestro mediante un proceso externo futuro con estilos semánticos.
+- Solo GUIA_DE_PUBLICACION.docx se produce como Word de entrega; el manuscrito Markdown genera EPUB y PDF.
 - El PDF de impresión se producirá mediante un motor de maquetación futuro y se verificará contra KDP; Canva puede aportar cubierta y recursos, no sustituye esa validación.
 - No se implementan scripts de exportación en esta fase.
-- Canva no sustituye `PORTADA_EDITABLE.psd` ni `CUBIERTA_EDITABLE.psd`. La ruta técnica se investigará posteriormente y solo se declarará implementada tras abrir, editar y reexportar un archivo real en Photopea.
+- Canva es opcional y no sustituye la inspección final del JPG Kindle y el PDF de impresión.
 
 ## Créditos y cambios
 
@@ -77,7 +77,7 @@ Las guías de producción Remotion están disponibles, pero el 29 de noviembre d
 
 ## QA visual y variantes
 
-Cada pieza se revisa en su tamaño real y, cuando corresponda, en miniatura, escala de grises, impresión y vista Kindle. El control cubre fidelidad al manuscrito y al método, comprensión sin explicación oral, jerarquía, densidad, ortografía, contraste, orden de lectura, texto alternativo, ausencia de artefactos, licencia y correspondencia entre fuente editable y salida.
+Cada pieza se revisa en su tamaño real y, cuando corresponda, en miniatura, escala de grises, impresión y vista Kindle. El control cubre fidelidad al manuscrito y al método, comprensión sin explicación oral, jerarquía, densidad, ortografía, contraste, orden de lectura, texto alternativo, ausencia de artefactos, licencia y correspondencia entre el diseño aprobado y la salida.
 
 La edición española no se obtiene reemplazando texto sin revisión. Conserva la función y el significado, pero ajusta longitud, saltos, jerarquía y terminología. Los archivos, IDs o variantes y evidencias se mantienen separados por idioma y formato.
 
@@ -87,13 +87,13 @@ Antes de producción en serie se valida una muestra representativa. La correcci�
 
 Una plantilla editorial deberá definir campos, zonas seguras, dimensiones, tipografías/licencias, paleta, variantes, formato de exportación y responsable. Primero se probará con contenido ficticio o aprobado; después se documentará el esquema para Autofill si existen campos compatibles.
 
-Para variantes bilingües se identificarán como campos variables título, subtítulo, texto de contraportada, llamadas y nombres de ejercicios. Autofill solo se evaluará cuando exista una plantilla compatible y autorización. Imágenes y composición pueden compartirse, pero cada idioma necesita ajuste manual de tipografía y distribución. La cubierta impresa se crea después del interior final, se calcula por edición con su recuento real de páginas y utiliza su plantilla oficial KDP; nunca se reutiliza el mismo lomo por suposición.
+Para variantes bilingües se identificarán como campos variables título, subtítulo, texto de contraportada, llamadas y nombres de ejercicios. Cada idioma necesita ajuste tipográfico. La cubierta impresa se calcula por edición con las páginas reales y especificaciones KDP; una plantilla oficial puede consultarse temporalmente si hace falta, sin generar un archivo contractual.
 
-Los activos, fuentes, versiones y licencias se registran. La autoría registrada en `BOOK_BRIEF.md` o, en su ausencia, en `EDITORIAL.local.md` debe coincidir entre metadatos, interior y cubierta. Las guías o la plantilla oficial pueden conservarse en capas bloqueadas y ocultables del PSD, pero no se exportan en el JPG o PDF final.
+Los activos, fuentes, versiones y licencias se registran. La autoría de BOOK_BRIEF.md o, si falta, EDITORIAL.local.md debe coincidir entre metadatos, interior y cubierta. Guías y referencias técnicas no aparecen en el JPG ni en el PDF finales.
 
 
 ## Dirección artística de cubiertas desde el libro 004
 
-La autoridad metodológica para cubiertas es `COVER_ART_DIRECTION.md`. Canva es opcional: se usa la mejor herramienta realmente disponible y autorizada, sin instalar servicios, contratar planes ni consumir créditos sin permiso. Antes de producir una cubierta completa se comparan dos o tres conceptos breves y se selecciona uno. Si se genera arte, se produce sin texto cuando corresponda y se conservan por separado arte o fondo, elementos decorativos y texto para la composición editable; Photopea se usa principalmente para componer y verificar la editabilidad del PSD.
+La autoridad metodológica para cubiertas es COVER_ART_DIRECTION.md. Canva es opcional: se usa la mejor herramienta disponible y autorizada, sin gastos ni créditos sin permiso. Se comparan dos o tres conceptos antes de producir la cubierta. La composición final se comprueba en PORTADA.jpg y CUBIERTA_COMPLETA.pdf; no se exigen PSD ni pruebas de editabilidad.
 
 La cubierta seleccionada se comprueba a 100, 150 y 250 px y a tamaño original, con una comparación acotada frente a competidores pertinentes. Las pruebas se documentan en el informe de calidad existente, sin capturas masivas ni un entregable adicional. Esta regla no modifica las cubiertas 001–003.

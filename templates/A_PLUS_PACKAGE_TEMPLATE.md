@@ -43,7 +43,7 @@ Repetir la sección por módulo. El copy no incluye precios, descuentos, promoci
 
 ## Archivos finales
 
-| Archivo | Formato | Píxeles | Peso | PPI | RGB | Fuente editable / Canva ID | Licencia | IA | Validado |
+| Archivo | Formato | Píxeles | Peso | PPI | RGB | Procedencia / Canva ID si aplica | Licencia | IA | Validado |
 |---|---|---:|---:|---:|---|---|---|---|---|
 | `IMAGES/` | JPG / PNG |  |  |  | Sí |  |  | generated / assisted / none | No |
 

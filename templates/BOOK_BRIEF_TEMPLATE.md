@@ -21,7 +21,7 @@
 | Title |  |  |
 | Subtitle |  |  |
 | Primary marketplaces |  |  |
-| Planned formats | EPUB, DOCX, print PDF, Kindle JPG/PSD, print-cover PDF/PSD | EPUB, DOCX, print PDF, Kindle JPG/PSD, print-cover PDF/PSD |
+| Planned formats | EPUB, print PDF, Kindle JPG, print-cover PDF | EPUB, print PDF, Kindle JPG, print-cover PDF |
 | Trim size |  |  |
 | ISBN/identifiers |  |  |
 | Metadata record | `metadata/en-US/` | `metadata/es/` |

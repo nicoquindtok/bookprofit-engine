@@ -31,8 +31,8 @@ Cada edición se publicará y gestionará como producto separado en KDP, con arc
 - manuscrito localizado;
 - keywords, categorías, descripción y precio;
 - portada Kindle y cubierta completa impresa;
-- PSD editables y plantilla oficial KDP de la edición;
-- EPUB, DOCX y PDF;
+- portada Kindle JPG y cubierta impresa PDF propias, con dimensiones calculadas por edición;
+- EPUB y PDF por edición; una sola guía DOCX bilingüe para el libro;
 - contenido A+ completo desde el proyecto 003 y recomendaciones de marketing o textos publicitarios complementarios;
 - ISBN/ASIN u otros identificadores;
 - informe y aprobación de calidad.
@@ -114,10 +114,10 @@ La edición traducida debe superar, como mínimo:
 - adaptación cultural y unidades;
 - consistencia entre interior, portada, cubierta y metadatos;
 - enlaces, navegación, accesibilidad e imágenes;
-- EPUB, DOCX y PDF de cada edición;
+- EPUB y PDF de cada edición, más guía DOCX bilingüe única;
 - cubierta impresa calculada con las páginas reales de esa edición;
-- PSD propios, capas/texto editables y correspondencia con el JPG/PDF final;
-- plantilla KDP y configuración de impresión propias de la edición.
+- correspondencia entre portada JPG, cubierta PDF, interior y metadatos;
+- configuración de impresión de cada edición integrada en GUIA_DE_PUBLICACION.docx.
 
 Un revisor no debe limitarse a comparar palabras: debe comprobar que una persona del mercado objetivo entiende y puede aplicar la misma instrucción.
 

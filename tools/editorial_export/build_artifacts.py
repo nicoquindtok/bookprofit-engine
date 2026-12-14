@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build provisional DOCX, reflowable EPUB 3 and 6x9 PDF from canonical Markdown."""
+"""Build provisional reflowable EPUB 3 and 6x9 PDF from canonical Markdown."""
 
 from __future__ import annotations
 
@@ -235,7 +235,7 @@ def main():
     ap=argparse.ArgumentParser(); ap.add_argument("--input",type=Path,required=True); ap.add_argument("--outdir",type=Path,required=True); ap.add_argument("--lang",required=True); ap.add_argument("--slug",required=True); ap.add_argument("--author"); a=ap.parse_args()
     author=resolve_author(a.input,a.author)
     a.outdir.mkdir(parents=True,exist_ok=True); items=parse(a.input)
-    build_docx(items,a.outdir/(a.slug+".docx"),a.lang,author); build_pdf(items,a.outdir/(a.slug+"-6x9.pdf"),a.lang,author); build_epub(items,a.outdir/(a.slug+".epub"),a.lang,author); validate_epub(a.outdir/(a.slug+".epub"))
-    for ext in (".docx",".epub","-6x9.pdf"):
+    build_pdf(items,a.outdir/(a.slug+"-6x9.pdf"),a.lang,author); build_epub(items,a.outdir/(a.slug+".epub"),a.lang,author); validate_epub(a.outdir/(a.slug+".epub"))
+    for ext in (".epub","-6x9.pdf"):
         p=a.outdir/(a.slug+ext); print(f"{p}\t{p.stat().st_size}\t{hashlib.sha256(p.read_bytes()).hexdigest()}")
 if __name__=="__main__": main()

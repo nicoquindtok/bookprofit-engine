@@ -98,14 +98,12 @@ Para el piloto visual de Book 001, cada muestra se puntúa de 0 a 10 en fidelida
 - [ ] Sin posiciones absolutas innecesarias ni saltos pensados como página impresa.
 - [ ] Imágenes adaptables y optimizadas.
 - [ ] El archivo exacto abre, convierte y se visualiza correctamente en Kindle Previewer, sin errores de conversión; la estructura, navegación y activos se comprueban también de forma determinista.
-- [ ] La inspección nativa es representativa y puntual. No requiere capturas masivas, una imagen por página ni repetir dispositivos o tamaños cuando no existe una incidencia concreta.
+- [ ] Cada EPUB definitivo tuvo una conversión funcional y una inspección de hasta cinco pantallas en una vista Kindle representativa: portada, inicio, interior, elemento gráfico si existe y tramo final; se comprobó navegación, errores y advertencias. Tras corregir un defecto localizado se permite una sola repetición del EPUB afectado. No se repiten dispositivos, orientaciones ni tamaños de letra sin incidencia concreta.
 
-## DOCX maestro de intercambio
+## Guía única de publicación
 
-- [ ] Estilos de Word semánticos, índice actualizable y saltos controlados.
-- [ ] Sin formato manual frágil ni objetos flotantes innecesarios.
-- [ ] Idioma y propiedades del documento correctos.
-- [ ] El archivo exacto abre en Word, permite edición y no presenta errores estructurales. No se exige renderizar ni capturar cada página.
+- [ ] GUIA_DE_PUBLICACION.docx reúne los datos de ambas ediciones según FINAL_DELIVERY_STANDARD.md.
+- [ ] El DOCX exacto conserva estructura válida, todos los contenidos obligatorios, organización legible y correspondencia con los archivos finales; su apertura en Word es opcional. No se generan DOCX de manuscritos.
 
 ## PDF de tapa blanda
 
@@ -115,28 +113,21 @@ Para el piloto visual de Book 001, cada muestra se puntúa de 0 a 10 en fidelida
 - [ ] La primera página no muestra número; las pares lo sitúan abajo a la izquierda y las impares abajo a la derecha, con anclaje exterior fijo, crecimiento hacia el interior y holgura adicional sobre el mínimo de KDP.
 - [ ] Páginas individuales, orientación uniforme, fuentes incrustadas e imágenes suficientes para impresión.
 - [ ] Viudas, huérfanas, ríos, cortes, páginas accidentales y numeración revisados.
-- [ ] Preflight automatizado de tamaño, fuentes, imágenes, seguridad, estructura y geometría real, más muestreo visual puntual cuando aporte evidencia nueva. KDP Print Previewer y la prueba física corresponden a la etapa de publicación del propietario y no bloquean la entrega local; una comprobación estructural correcta no sustituye la geometría.
-- [ ] La cubierta usa la plantilla de KDP generada con el recuento final de páginas.
+- [ ] Preflight automatizado de tamaño, fuentes, imágenes, seguridad, estructura y geometría real sobre todas las páginas, más muestreo visual de hasta cinco páginas por interior cuando aporte evidencia nueva; solo se inspeccionan páginas adicionales si un defecto concreto lo exige. KDP Print Previewer y la prueba física corresponden a la etapa de publicación del propietario y no bloquean la entrega local; una comprobación estructural correcta no sustituye la geometría.
+- [ ] La cubierta usa dimensiones y lomo calculados con el recuento final y los parámetros KDP aplicables.
 
-## Cubiertas y fuentes PSD
+## Cubiertas finales
 
 ### Gate artístico y comercial (V2 — `editorial-cover-review`)
 
 Antes o de forma independiente al gate técnico, auditar la versión final exacta de cada cubierta (portada frontal, contraportada, cubierta completa y miniaturas a 100, 150 y 250 px) mediante `.agents/skills/editorial-cover-review/SKILL.md` contra `COVER_ART_DIRECTION.md` (V2) y las referencias pertinentes de `editorial/cover-references/REFERENCE_INDEX.md`.
 
-El revisor independiente no recibe puntuaciones previas del diseñador y verifica primero las **13 causas de rechazo automático** de `COVER_ART_DIRECTION.md` §9 (palabras cortadas o fuera de zona segura, título ilegible, jerarquía deficiente, imagen desconectada, vacío sin intención artística, tipografía diminuta, contraportada ilegible, plantilla rechazada repetida, identidad copiada de otro libro, ausencia de foco dominante, guías visibles, desajuste PSD/exportación o incumplimiento KDP). Un defecto crítico **no** se compensa con una media elevada. Si falla, emitir instrucciones visuales y medibles concretas.
+El revisor independiente no recibe puntuaciones previas del diseñador y verifica primero las **13 causas de rechazo automático** de `COVER_ART_DIRECTION.md` §9 (palabras cortadas o fuera de zona segura, título ilegible, jerarquía deficiente, imagen desconectada, vacío sin intención artística, tipografía diminuta, contraportada ilegible, plantilla rechazada repetida, identidad copiada de otro libro, ausencia de foco dominante, guías visibles, desajuste entre archivos finales o incumplimiento KDP). Un defecto crítico **no** se compensa con una media elevada. Si falla, emitir instrucciones visuales y medibles concretas.
 
 El aprobado artístico-comercial y el aprobado técnico son independientes: la cubierta solo supera control de calidad cuando ambos constan como aprobados.
 
-- [ ] `PORTADA_EDITABLE.psd` y `CUBIERTA_EDITABLE.psd` abren sin errores en Photopea.
-- [ ] Fondo, imágenes, elementos, título, subtítulo, autora, contraportada, lomo, código de barras, plantilla y guías están separados y organizados cuando correspondan.
-- [ ] Título, subtítulo, autora, contraportada y lomo son texto nativo editable; no están rasterizados.
-- [ ] La imagen principal puede sustituirse sin reconstruir el diseño y es independiente del fondo.
-- [ ] Las capas de guía y plantilla están bloqueadas u ocultables y no aparecen en los archivos finales.
 - [ ] Las fuentes tienen nombre, versión, procedencia y licencia comercial registrados; no se distribuyen contra licencia.
-- [ ] Se realizaron cambios de prueba de texto, estilo, posición, color e imagen, y una reexportación desde Photopea.
-- [ ] `PORTADA.jpg` corresponde visualmente a `PORTADA_EDITABLE.psd`.
-- [ ] `CUBIERTA_COMPLETA.pdf` corresponde visualmente a `CUBIERTA_EDITABLE.psd`.
+- [ ] PORTADA.jpg y CUBIERTA_COMPLETA.pdf corresponden al título, subtítulo, autoría, interior y guía de su edición; se comprueban legibilidad, seguridad, sangrado y calidad sobre los archivos finales.
 
 ## Contenido A+ y recursos comerciales
 
@@ -150,7 +141,7 @@ Aplicable como gate obligatorio desde el proyecto 003 y siempre por separado par
 - [ ] No contiene precios, descuentos, promociones, opiniones de compradores, llamadas de compra, urgencia, garantías, información de envío, contacto externo, enlaces, QR ni comparaciones con competidores.
 - [ ] Los gráficos comparativos, si existen, incluyen únicamente libros de la propia cuenta KDP y datos verificables.
 - [ ] El texto alternativo describe la imagen y resulta útil para lectores de pantalla; no se usa como depósito de keywords.
-- [ ] Activos, fuentes, licencias, procedencia, clasificación de IA, fuente editable y archivo final están registrados.
+- [ ] Activos, fuentes, licencias, procedencia, clasificación de IA y archivo final están registrados.
 - [ ] Cada pieza supera impacto visual, calidad artística, diferenciación, coherencia con el género, conexión emocional responsable, claridad de propuesta, fidelidad al libro y adecuación al marketplace.
 - [ ] Una pieza técnicamente correcta pero comercialmente mediocre fue corregida o sustituida; no se aprueba por mera ausencia de errores técnicos.
 - [ ] Un archivo final listo para cargar acompaña cada imagen requerida; los enlaces a Canva son solo trazabilidad.
@@ -159,15 +150,13 @@ Flyers, banners, mockups e imágenes promocionales complementarios se evalúan c
 
 ## Paquete contractual final
 
-- [ ] Existen los tres archivos exactos de `KINDLE/` y los cinco de `PRINT_ON_DEMAND/` exigidos por `FINAL_DELIVERY_STANDARD.md`.
-- [ ] `INTERIOR.pdf` es la versión final aprobada y su recuento real coincide con `CONFIGURACION_IMPRESION.docx`.
-- [ ] `PLANTILLA_KDP.png` procede del calculador oficial con los parámetros de esta edición.
-- [ ] Dimensiones, lomo, sangrado, zonas seguras y reserva de código de barras coinciden con la plantilla oficial.
-- [ ] Las imágenes alcanzan el objetivo de 300 PPI efectivos al tamaño final.
-- [ ] El PDF final no contiene guías, plantilla, marcas de corte, barras de color ni elementos auxiliares.
-- [ ] Se registraron pruebas reales, hashes/versiones, incidencias e intervención humana.
-- [ ] Existe autorización aplicable —humana o general registrada— para trasladar la edición a la raíz de entrega elegida por el usuario.
-- [ ] Desde el proyecto 003, existe `MARKETING/A_PLUS/A_PLUS_PACKAGE.md` y todos los archivos finales enumerados para esta edición.
+- [ ] Están todos los archivos exigibles por formato e idioma conforme a FINAL_DELIVERY_STANDARD.md, con una sola guía DOCX bilingüe.
+- [ ] INTERIOR.pdf es la versión final aprobada; sus páginas y parámetros coinciden con la guía y con las dimensiones calculadas de la cubierta.
+- [ ] Dimensiones, lomo, sangrado, zonas seguras y reserva de código de barras cumplen KDP.
+- [ ] Las imágenes tienen resolución efectiva suficiente y el PDF final no contiene guías, marcas de corte ni barras de color.
+- [ ] Se registraron solo las pruebas reales necesarias, versiones e incidencias que afectan los archivos finales.
+- [ ] Existe autorización aplicable para trasladar la edición.
+- [ ] Desde el proyecto 003, existe A_PLUS_PACKAGE.md y todos sus archivos finales por edición; desde el 004, AMAZON_ADS.md.
 
 ## Validación eficiente y evidencia visual
 
@@ -175,7 +164,7 @@ Priorizar validadores deterministas, apertura nativa y muestras pequeñas justif
 
 ## Cierre
 
-El responsable de calidad registra archivo, hash o versión, pruebas, incidencias, correcciones y decisión en el informe de cada idioma bajo `quality/`. Las lecciones reutilizables se registran en `EDITORIAL_ISSUES_AND_LESSONS.md` y se clasifican como universales, lingüísticas, de género, audiencia o excepción. Cualquier cambio posterior invalida las pruebas afectadas; un cambio de páginas o configuración de impresión invalida además la plantilla y la cubierta completa. Una prueba pendiente nunca se marca como superada. Véanse `TRANSLATION_AND_LOCALIZATION.md` y `FINAL_DELIVERY_STANDARD.md`.
+El responsable de calidad registra archivo, hash o versión, pruebas, incidencias, correcciones y decisión en el informe de cada idioma bajo `quality/`. Las lecciones reutilizables se registran en `EDITORIAL_ISSUES_AND_LESSONS.md` y se clasifican como universales, lingüísticas, de género, audiencia o excepción. Cualquier cambio posterior invalida las pruebas afectadas; un cambio de páginas o configuración de impresión invalida además las dimensiones y la cubierta completa. Una prueba pendiente nunca se marca como superada. Véanse `TRANSLATION_AND_LOCALIZATION.md` y `FINAL_DELIVERY_STANDARD.md`.
 
 
 ## Control de Amazon Ads desde el libro 004

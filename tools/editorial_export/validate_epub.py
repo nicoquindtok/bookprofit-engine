@@ -151,7 +151,7 @@ def main() -> None:
         "details": details,
         "errors": errors,
         "status": status,
-        "limitation": "This report is the structural and asset-level preflight. Separate QA confirms that Kindle Previewer 4.0.5 opened and converted both exact final EPUB files without conversion errors or notices.",
+        "limitation": "Structural and asset-level preflight only. This script does not open or convert the EPUB in Kindle Previewer or perform visual inspection; record that functional validation separately for each exact final EPUB.",
     }
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

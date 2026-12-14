@@ -122,15 +122,13 @@ Superficie comercial integrada con portada y lomo usando la descripción comerci
 
 ---
 
-## 11. Construcción en Photopea
+## 11. Construcción gráfica de los archivos finales
 
-Construir el PSD editable con capas independientes (imagen artística, fondo, capas tipográficas nativas editables, capas independientes por palabra cuando cambie el tamaño, elementos gráficos y guías ocultables `safe_guides_hideable` / `kdp_guides_hideable`). Renderizar prueba preliminar, medir límites visibles mediante renderizado aislado de capas tipográficas y exportar propuesta antes de generar definitivos.
-
----
+Componer con la herramienta disponible y autorizada. Renderizar pruebas preliminares de portada y cubierta; medir caracteres visibles y contrastes sobre la exportación real, ajustar tipografía y jerarquía por idioma, y exportar únicamente JPG Kindle y PDF de cubierta impresos cuando correspondan. Puede conservarse una fuente de trabajo temporal si resulta útil, pero ni PSD ni capas editables son entregables o gates.
 
 ## 12. Márgenes y seguridad de impresión
 
-Usar la plantilla oficial KDP de cada edición según paginación real vigente (`>= 79` págs. para texto en lomo). Verificar simultáneamente ocupación mínima del espacio, separación editorial adicional de `0,125 in` respecto a los límites KDP, sangrado (`0,125 in`), lomo, código de barras libre y ausencia de edición Kindle en libros exclusivamente impresos.
+Calcular las dimensiones y zonas seguras de cada edición conforme al interior final y a las especificaciones KDP vigentes (>= 79 páginas para texto en lomo). La plantilla oficial solo puede consultarse temporalmente si hace falta. Verificar ocupación, margen editorial adicional de 0,125 in, sangrado de 0,125 in, lomo, código de barras y formato Kindle cuando corresponda.
 
 ---
 
@@ -138,7 +136,7 @@ Usar la plantilla oficial KDP de cada edición según paginación real vigente (
 
 El revisor (`editorial-cover-review`) mide sobre píxeles aislados renderizados y registra: ancho útil real, ancho y `%` del título, altura y `%` del título, ancho y `%` del subtítulo, altura de mayúsculas/tamaños efectivos, contraste (`>= 4,5:1`), separación a márgenes y resultado real en `100 / 150 / 250 px`, además de comprobar los 8 criterios cualitativos de coherencia semántica, jerarquía, género y contraportada.
 
-Cualquier incumplimiento de mínimos/máximos, texto cortado, contraste insuficiente, fallo en miniaturas, franja vacía `> 20 %`, recuadro en autora, recurso prohibido, guías visibles, desajuste PSD/exportación o incumplimiento KDP implica **RECHAZO AUTOMÁTICO** (incompensable por puntuación artística).
+Cualquier incumplimiento de mínimos/máximos, texto cortado, contraste insuficiente, fallo en miniaturas, franja vacía `> 20 %`, recuadro en autora, recurso prohibido, guías visibles, desajuste entre archivos finales o incumplimiento KDP implica **RECHAZO AUTOMÁTICO** (incompensable por puntuación artística).
 
 ---
 

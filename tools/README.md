@@ -1,30 +1,12 @@
 # Herramientas editoriales
 
-Este directorio se reserva para auxiliares reproducibles de validación, conversión y control de versiones.
+Las herramientas apoyan el contrato vigente de editorial/FINAL_DELIVERY_STANDARD.md. No se publican libros, activan campañas, almacenan credenciales ni consumen créditos sin autorización.
 
-Reglas permanentes:
+- editorial_quality/analyze_manuscript.py: señales configurables; no aprueba por sí solo un manuscrito.
+- editorial_export/build_final_artifacts.py: CLI de EPUB y PDF derivados del maestro Markdown. La función histórica de DOCX puede permanecer para reproducir libros antiguos, pero la CLI no genera manuscritos Word.
+- editorial_export/build_delivery_candidate.py: ensambla por formato la guía DOCX bilingüe, EPUB/JPG Kindle, PDF interior/cubierta, AMAZON_ADS.md y A+ cuando corresponden. Su JSON de entrada declara autoría, guía, ediciones, archivos y dimensiones de impresión; --check-config comprueba entradas sin escribir.
+- editorial_export/validate_delivery_candidate.py: verifica integridad, manifiesto interno, formatos, dimensiones y geometría del PDF final. No exige PSD, plantilla PNG, manuscrito DOCX ni configuración DOCX separada.
+- editorial_export/photopea_bridge.py y validate_photopea_psd.py: herramientas históricas opcionales para reproducciones anteriores; no son gates del contrato vigente ni requieren instalación.
+- editorial_export/build_cover_assets.py: productor histórico del libro 001; sus parámetros de plantilla son opcionales y no definen el contrato actual.
 
-- no se instalan dependencias;
-- no se desarrollan scripts de exportación sin su fase y autorización;
-- la producción y validación de PSD requieren prueba real del archivo exacto en Photopea;
-- no se automatiza publicación;
-- no se almacenan credenciales ni tokens;
-- no se llama a generación de Canva con créditos.
-
-Toda herramienta documenta entradas, salidas, versión, licencia, límites, pruebas, reversibilidad y relación con los archivos canónicos.
-
-## Herramientas implementadas
-
-- `editorial_quality/analyze_manuscript.py`: analizador determinista multilingüe y configurable de señales editoriales. No instala dependencias, no usa red, no detecta autoría por IA y no emite por sí solo una aprobación. Véase `editorial_quality/README.md`.
-
-La investigación técnica posterior podrá evaluar Photopea, herramientas locales, scripts y alternativas gratuitas o de bajo coste para producir PSD por capas. No se declarará una solución compatible hasta probar un archivo real con capas y texto editables y reexportación correcta; un servicio de pago requerirá aprobación previa.
-
-
-### Ensamblado, validación y puente Photopea configurables
-
-`editorial_export/build_delivery_candidate.py` recibe `--book-root`, `--config`, `--stage` y `--languages`; el JSON suministrado por el libro debe declarar autoría, guía DOCX, ediciones, parámetros de impresión, rutas de artefactos e informes exactos. `--check-config` verifica las entradas sin escribir. El script no aporta títulos, dimensiones ni declaraciones de calidad por defecto.
-
-`editorial_export/validate_delivery_candidate.py` recibe `--stage` o `--book-root`, `--languages` y, cuando se disponga de ellos, `--expectations`; coteja hashes del manifiesto, estructura de EPUB/DOCX, dimensiones, PDF y geometría del interior exacto. Una plantilla KDP de 600 ppp y un PSD de cubierta de 300 ppp pueden representar la misma geometría física: la comparación admite una escala entera coherente en ambos ejes, con tolerancia de redondeo, en vez de exigir píxeles idénticos. Un manifiesto divergente sigue siendo fallo.
-
-`editorial_export/photopea_bridge.py` recibe `--book-root`, `--config`, `--output-root` y `--languages`. El JSON del libro proporciona los scripts de portada y cubierta y sus destinos; el puente conserva creación, edición de prueba, inspección y render. `--check-config` enumera trabajos sin iniciar el servidor. Su disponibilidad no demuestra que un PSD concreto haya superado la prueba real en Photopea.
-
+El manifiesto técnico del candidato permanece internamente y no se entrega al propietario. El validador comprueba estructura y correspondencia básica de GUIA_DE_PUBLICACION.docx sin requerir Microsoft Word; su resultado no certifica la presentación visual. Comprueba estructura EPUB y geometría PDF, pero no ejecuta Kindle Previewer. La conversión y muestra visual de cada EPUB exacto se registran por separado. Los gates artístico-comercial y KDP siguen siendo obligatorios sobre archivos finales exactos.

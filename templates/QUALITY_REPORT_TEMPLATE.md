@@ -47,12 +47,7 @@ None recorded.
 | Zero safe-margin violations in visible/printable objects | pending |  |
 | Page 1 unnumbered; even-left and odd-right numbering | pending |  |
 | Digit transitions 9/10, 99/100, 109/110 and synthetic 199/200, 999/1000 | pending |  |
-| Official KDP template matches this edition | pending |  |
-| Print settings match interior/template/cover | pending |  |
-| PSD has independent, organized layers | pending |  |
-| Text remains natively editable | pending |  |
-| Photopea open/edit/reexport test | pending |  |
-| PSD/JPG and PSD/PDF visual correspondence | pending |  |
+| Print settings match interior/guide/cover | pending |  |
 | 300 PPI effective target and physical dimensions | pending |  |
 | Bleed, safe zones, spine and barcode reserve | pending |  |
 | No guides/template/crop marks in final files | pending |  |

@@ -6,9 +6,9 @@
 
 ## Kindle eBook
 
-- KDP admite DOC/DOCX y EPUB, entre otros formatos. Para contenido reflowable, este sistema prioriza EPUB como entrega Kindle y conserva DOCX como formato editable/intercambiable.
+- KDP admite DOC/DOCX y EPUB, entre otros formatos. Para contenido reflowable, este sistema entrega EPUB desde el manuscrito maestro Markdown; no produce DOCX del manuscrito.
 - El EPUB debe cumplir las Kindle Publishing Guidelines y validarse con Kindle Previewer antes de cargarse.
-- Kindle Previewer abre EPUB y DOC/DOCX en inglés, permite comprobar tamaños de pantalla, orientación, fuente y compatibilidad con Enhanced Typesetting.
+- Kindle Previewer abre EPUB; para el contrato actual se usa una vista de lectura Kindle representativa por idioma. Si la versión disponible no ofrece esa vista, se usa la más apropiada y se registra la limitación. La comprobación multidispositivo no forma parte del gate local.
 - MOBI no forma parte del flujo previsto.
 
 Fuentes oficiales: [formatos de manuscrito eBook](https://kdp.amazon.com/en_US/help/topic/G200634390), [Kindle Previewer](https://kdp.amazon.com/en_US/help/topic/G202131170) y [rutas para publicar contenido Kindle](https://kdp.amazon.com/en_US/help/topic/G79CTKR8BX79E96L).
@@ -66,16 +66,16 @@ Fuentes oficiales verificadas el 30 de noviembre de 2026: [márgenes, sangrado y
 
 - Un único PDF continuo: contraportada + lomo + portada.
 - Sangrado obligatorio de `0,125 in` en todos los lados.
-- El texto y los elementos esenciales de portada y contraportada deben quedar al menos `0,25 in` desde el borde exterior total de la cubierta. Con un sangrado de `0,125 in`, esto equivale a `0,125 in` dentro de la línea de corte. La plantilla oficial específica de la edición prevalece para zonas seguras, lomo y código de barras.
+- El texto y los elementos esenciales de portada y contraportada deben quedar al menos `0,25 in` desde el borde exterior total de la cubierta. Con un sangrado de `0,125 in`, esto equivale a `0,125 in` dentro de la línea de corte. Las especificaciones oficiales y el cálculo específico de la edición prevalecen para zonas seguras, lomo y código de barras.
 - Fuentes incrustadas, transparencias aplanadas y sin seguridad en el archivo entregado.
 - Texto en lomo: KDP solo lo imprime con más de 79 páginas; dejar al menos `0,0625 in` entre texto y bordes del lomo.
 - Si no se aporta código de barras, KDP lo coloca; la zona reservada debe mantenerse libre.
 - Las dimensiones de cubierta y lomo se calculan solo después de aprobar el interior y fijar encuadernación, tamaño de corte, papel, tinta, dirección de lectura, sangrado y recuento real de páginas mediante el [KDP Cover Calculator](https://kdp.amazon.com/cover-templates).
-- El calculador oficial permite descargar una guía PDF/PNG. La PNG específica de cada edición se conserva como `PLANTILLA_KDP.png` y se usa como referencia en una capa bloqueada y ocultable del PSD.
+- El calculador oficial permite consultar o descargar temporalmente una guía PDF/PNG cuando sea imprescindible; no se produce, almacena ni entrega una plantilla independiente.
 - No se acepta un ancho de lomo estimado, fijado manualmente ni reutilizado desde otro idioma.
 - El PDF final no debe mostrar plantilla, guías, marcas de corte, barras de color ni texto auxiliar.
 - Las imágenes de cubierta deben alcanzar al menos 300 DPI/PPI efectivos al tamaño final. Para impresión, KDP recomienda trabajar en CMYK y evitar colores directos o espacios de color mezclados.
-- Si cambia el PDF interior, su recuento de páginas o cualquier parámetro de impresión, deben regenerarse la plantilla, el PSD, el PDF de cubierta y sus validaciones.
+- Si cambia el PDF interior, su recuento de páginas o cualquier parámetro de impresión, se recalculan las dimensiones y se regeneran el PDF de cubierta y sus validaciones afectadas.
 
 Fuentes oficiales: [Create a Paperback Cover](https://kdp.amazon.com/en_US/help/topic/G201953020) y [Paperback Submission Guidelines](https://kdp.amazon.com/en_US/help/topic/G201857950).
 
@@ -88,13 +88,9 @@ Fuentes oficiales: [Create a Paperback Cover](https://kdp.amazon.com/en_US/help/
 
 Fuente oficial: [criterios de cubierta eBook](https://kdp.amazon.com/en_US/help/topic/G200645690).
 
-La entrega contractual conserva además `PORTADA_EDITABLE.psd`, que debe corresponder al JPEG y superar una prueba real de edición en Photopea. KDP no exige ese PSD: es un requisito interno permanente de reproducibilidad.
-
 ## Archivos contractuales por edición
 
-Además de cumplir los formatos de carga de KDP, cada edición debe entregar los ocho archivos editoriales con nombres exactos definidos en `FINAL_DELIVERY_STANDARD.md`: tres bajo `KINDLE/` y cinco bajo `PRINT_ON_DEMAND/`. Desde el proyecto 003 se añade el paquete contractual `MARKETING/A_PLUS/` de cada idioma. `CONFIGURACION_IMPRESION.docx` registra los parámetros reales del calculador, la versión del interior y los resultados de validación.
-
-Los PSD y `PLANTILLA_KDP.png` son fuentes de producción y evidencia interna; no se cargan como sustitutos de los archivos aceptados por KDP.
+Los nombres y formatos exigibles por edición se definen exclusivamente en FINAL_DELIVERY_STANDARD.md. La guía bilingüe única integra configuración de impresión e instrucciones de publicación. No se generan PSD, DOCX de manuscritos, plantilla KDP PNG ni configuración DOCX separada como productos obligatorios.
 
 ## Metadatos y ficha comercial
 
@@ -167,8 +163,8 @@ Fuente oficial: [Publicidad para libros de KDP](https://kdp.amazon.com/es_ES/hel
 3. Solicitar y revisar una prueba física cuando la propietaria lo decida y el flujo de publicación lo permita.
 4. La propietaria confirma metadatos, derechos territoriales, precio, ISBN, declaración de IA y archivos exactos en la plataforma.
 5. Registrar autorización humana antes de pulsar publicar.
-6. Confirmar que el recuento del interior coincide con la plantilla, el lomo, el PSD, el PDF de cubierta y `CONFIGURACION_IMPRESION.docx`.
-7. Confirmar que los PSD se abren, editan y reexportan en Photopea y que las guías no aparecen en JPG/PDF.
+6. Confirmar que el recuento del interior coincide con la configuración integrada en la guía, el lomo y el PDF de cubierta.
+7. Confirmar que PORTADA.jpg y CUBIERTA_COMPLETA.pdf cumplen calidad gráfica V3, legibilidad y especificaciones técnicas sobre los archivos finales.
 8. Trasladar a la raíz de entrega elegida por el usuario el paquete que cumpla `FINAL_DELIVERY_STANDARD.md` y la autorización aplicable; las acciones manuales de publicación no son gates de traslado.
 
 

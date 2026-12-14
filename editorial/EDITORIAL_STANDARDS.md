@@ -58,7 +58,7 @@ Desde el libro 004, la dirección artística y la evaluación comercial de cubie
 - PDF de impresión: paginado 6 × 9, con control de márgenes, sangrado, viudas, huérfanas y resolución.
 - No depender solo del color; proporcionar texto alternativo útil para imágenes informativas.
 - Probar también en escala de grises y, cuando corresponda, contraste mínimo de 4,5:1 para texto normal, 3:1 para texto grande y contraste suficiente de los objetos gráficos necesarios. El texto esencial debe seguir siendo texto real siempre que el formato lo permita.
-- Las cubiertas finales deben corresponder a una fuente PSD reproducible con capas reales, texto nativo y compatibilidad comprobada en Photopea conforme a `FINAL_DELIVERY_STANDARD.md`.
+- Las cubiertas finales JPG y PDF deben superar por separado calidad gráfica V3 y controles técnicos KDP conforme a FINAL_DELIVERY_STANDARD.md; no se exige PSD.
 - Usar únicamente tipografías con licencia comercial registrada; no redistribuir archivos de fuente cuando la licencia no lo permita.
 - Cubierta, subtítulo, descripción, apertura y método deben prometer la misma clase de experiencia; la coherencia visual no autoriza ampliar la promesa del contenido.
 

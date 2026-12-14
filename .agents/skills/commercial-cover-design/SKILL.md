@@ -5,7 +5,7 @@ description: Responsable de dirección artística comercial de portadas KDP (an�
 
 # Commercial Cover Design (Dirección Artística)
 
-Usa esta skill para construir la identidad gráfica de una cubierta partiendo del análisis semántico del título antes de generar arte o abrir Photopea.
+Usa esta skill para construir la identidad gráfica de una cubierta partiendo del análisis semántico del título antes de generar arte o escoger la herramienta de composición.
 
 ## Fuente canónica
 
